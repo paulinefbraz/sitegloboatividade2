@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Clone G1 - Layout Fiel</title>
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: #111;
+        display: flex;
+        justify-content: center;
+    }
+
+    .pagina-centralizada {
+        width: 100%;
+        max-width: 800px;
+        background-color: white;
+        min-height: 100vh;
+    }
+
+    .topo {
+        position: relative;
+        width: 100%;
+        height: 400px;
+        background-color: #000;
+        overflow: hidden;
+    }
+
+    .topo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .overlay-gradiente {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 60%;
+        background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    }
+
+    .texto-topo {
+        position: absolute;
+        bottom: 20px;
+        padding: 0 20px;
+        color: white;
+        font-size: 28px;
+        font-weight: bold;
+        line-height: 1.2;
+    }
+
+    .faixa-vermelha {
+        background-color: #c4170c;
+        color: white;
+        display: flex;
+        padding: 15px 10px;
+        font-size: 13px;
+        font-weight: bold;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        margin-bottom: 20px;
+    }
+
+    .item-faixa {
+        flex: 1;
+        padding: 0 10px;
+        text-align: left;
+    }
+
+    .area-cards {
+        display: flex;
+        gap: 10px;
+        padding: 0 10px 20px 10px;
+    }
+
+    .card {
+        flex: 1;
+        text-decoration: none;
+    }
+
+    .card img {
+        width: 100%;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .card h3 {
+        color: #c4170c;
+        font-size: 15px;
+        margin: 10px 0 5px 0;
+        line-height: 1.3;
+    }
+
+    .card p {
+        color: #666;
+        font-size: 12px;
+        margin: 0;
+        line-height: 1.2;
+    }
+
+    .ponto-vermelho {
+        color: #c4170c;
+        font-weight: bold;
+        margin-right: 3px;
+    }
+</style>
+</head>
+<body>
+
+    <div class="pagina-centralizada">
+        
+        <div class="topo">
+            <img src="img/topo.jpg">
+            <div class="overlay-gradiente"></div>
+            <div class="texto-topo">
+                Trump afirma que 'tudo foi destruído' no Irã e promete 3ª onda de ataques
+            </div>
+        </div>
+
+        <div class="faixa-vermelha">
+            <div class="item-faixa">• Israel ataca reunião que definiria o novo líder do Irã, diz jornal</div>
+            <div class="item-faixa">• Agência: estrondos são ouvidos em Dubai, Abu Dhabi e Doha; SIGA</div>
+            <div class="item-faixa">• General do Irã ameaça centros econômicos do Oriente Médio</div>
+        </div>
+
+        <div class="area-cards">
+
+            <div class="card">
+                <img src="img/img1.jpg">
+                <h3>Multidão no Irã vai a funeral de crianças; ONU pede apuração</h3>
+                <p><span class="ponto-vermelho">•</span> Escalada nuclear pode ser fatal, diz especialista</p>
+            </div>
+
+            <div class="card">
+                <img src="img/img2.jpg">
+                <h3>Trump ameaça usar bases da Espanha sem autorização</h3>
+                <p><span class="ponto-vermelho">•</span> O que está por trás do conflito entre EUA e Irã?</p>
+            </div>
+
+            <div class="card">
+                <img src="img/img3.jpg">
+                <h3>Valores da guerra: drones de US$ 20 mil x mísseis de US$ 4 mi</h3>
+                <p><span class="ponto-vermelho">•</span> Emirados criam corredor de segurança para voos</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
